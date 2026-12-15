@@ -1,5 +1,6 @@
 import { notFound } from 'next/navigation';
 import ToolCase from './tool-case';
+import RedditCase from './reddit-case';
 
 const cases = {
   campaign:{kicker:'母婴护理 · 小红书内容孵化',title:'Ms. Chu',period:'2025.07 — 2026.07',tone:'amber',summary:'围绕真实护理经验建立内容方向，联动香港及内地达人，让专业信息以更可信、更生活化的方式被用户看见。',stats:[['220万+','总曝光'],['33万+','总阅读'],['3.3万+','总互动'],['100+','达人合作']],bullets:[['达人合作推广','围绕品牌目标人群与产品定位，筛选与 Ms. Chu 品牌调性高度适配的母婴、敏感肌等垂类达人，以付费合作为核心，推动达人从真实使用体验出发，产出产品实测内容及高质量视觉素材。针对首轮合作达人进行二次筛选，结合内容质量、达人匹配度及合作表现，筛选优质达人推进深度视频合作，持续沉淀高质量达人资源与内容资产。'],['痛点内容策划','结合 Ms. Chu 品牌调性、目标用户痛点及产品核心卖点，持续优化内容侧重与传播方向。围绕「湿疹护理三件套」「天然有机」等核心卖点，重点策划使用前后效果对比、宝妈真实体验、敏感肌护理场景等内容，并结合季节变化、节日节点及日常使用场景规划多元化创意主题，提升内容的真实感、场景感与用户共鸣。'],['项目复盘','持续跟踪内容质量、互动反馈与达人表现，为后续合作筛选和内容方向提供依据。']]},
@@ -11,6 +12,7 @@ const cases = {
 export default async function CasePage({params}:{params:Promise<{id:string}>}){
   const {id}=await params;
   if(id==='product') return <ToolCase/>;
+  if(id==='reddit') return <RedditCase/>;
   const item=cases[id as keyof typeof cases];
   if(!item) notFound();
   return <main className={`casePage paper ${item.tone}`}><div className="grain"/>
