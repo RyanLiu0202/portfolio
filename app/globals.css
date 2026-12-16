@@ -18,6 +18,12 @@
 @media(min-width:561px) and (max-width:900px){.about{grid-template-columns:1.02fr .98fr;gap:32px;padding-top:95px;padding-bottom:55px}.about .photoDesk{min-height:470px}.about .mainPhoto{width:88%;right:0}.about .noteCard{right:-8px;top:55px}.about .tagRow{gap:7px}.about .tagRow span{padding:7px 12px}.about .aboutCopy h2{font-size:54px}}
 @media(max-width:900px){.espritBrief{grid-template-columns:1fr}.casePageHero.espritHero{padding:70px 30px}}
 @media(max-width:900px){.caseCards,.skillNotes{display:grid;grid-auto-flow:column;grid-template-columns:none;overflow-x:auto;overscroll-behavior-inline:contain;scroll-snap-type:x mandatory;padding:8px 24px 38px;margin-inline:-24px;scrollbar-width:thin}.caseCards{grid-auto-columns:min(78vw,430px);gap:22px}.skillNotes{grid-auto-columns:min(76vw,390px);gap:24px;margin-top:65px}.caseCard,.skillNotes article{scroll-snap-align:start}.caseCard:nth-child(2){margin-top:0}.skillNotes article:nth-child(n){transform:none}}
+.overseasActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
 #overseas .workHead .outlineBtn {
   display: inline-block;
   margin-top: 16px;

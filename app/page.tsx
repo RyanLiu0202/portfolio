@@ -28,8 +28,11 @@ export default function Home(){
           <h2 id="overseas-title">海外内容运营</h2>
         </div>
         <div>
-          <p>为 InkSonic 从零创建 Reddit 品牌社区，策划并发布英文首帖。</p>
-          <a className="outlineBtn" href="/case/reddit">查看 Reddit 案例 ↗</a>
+          <p>为 InkSonic 策划并发布英文博客，从零创建 Reddit 品牌社区并发布英文首帖。</p>
+          <div className="overseasActions">
+            <a className="outlineBtn" href="/case/reddit">查看 Reddit 案例 ↗</a>
+            <a className="outlineBtn" href="/case/blog">查看英文博客案例 ↗</a>
+          </div>
         </div>
       </div>
     </section>
