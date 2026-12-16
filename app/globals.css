@@ -51,3 +51,25 @@
   font-size: 13px;
   text-align: center;
 }
+
+.portfolioHome {
+  --section-space: 44px;
+}
+
+.portfolioHome > .section,
+.portfolioHome > .contact {
+  min-height: 0;
+  padding-block: var(--section-space);
+  scroll-margin-top: 72px;
+}
+
+.portfolioHome #overseas .workHead {
+  margin-bottom: 0;
+  gap: 24px;
+}
+
+@media (max-width: 900px) {
+  .portfolioHome {
+    --section-space: 28px;
+  }
+}

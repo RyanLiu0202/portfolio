@@ -12,7 +12,7 @@ const cases: CaseItem[] = [
 ];
 
 export default function Home(){
-  return <main>
+  return <main className="portfolioHome">
     <header className="siteNav"><a className="logo" href="#top">jiahua<span>.</span></a><nav><a href="#about">关于</a><a href="#work">品牌</a><a href="#tools">工具</a><a href="#skills">技能</a><a href="#contact">联系</a></nav><a className="outlineBtn" href="mailto:ryanliu200212@gmail.com">联系我</a></header>
 
     <section className="cover paper" id="top"><div className="grain"/><div className="coverCore"><p className="tinyRule">刘家华 / LIU JIAHUA</p><h1>port<span>folio</span></h1><h2>个人作品集</h2><p>用户运营 · 品牌项目执行</p><a href="#about" className="primaryBtn">了解我 <b>↘</b></a></div><span className="doodle d1">♥</span><span className="doodle d2">✦</span><span className="cornerNote">深圳 · 广州 / 2026</span></section>
