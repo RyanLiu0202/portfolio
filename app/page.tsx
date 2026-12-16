@@ -19,7 +19,7 @@ export default function Home(){
 
     <section className="about paper section" id="about"><div className="grain"/><div className="aboutCopy"><span className="eyebrow">刘家华 / JIAHUA LIU</span><h2>刘家华</h2><p>负责「创作者联盟」的日常运营，平台累计注册博主 1,000+。按内容标签和合作进度对达人分层，跟进达人报名、首单执行及后续合作。同时参与品牌项目执行，负责对接客户与创作者，跟进内容审核、发布交付和数据复盘。</p><div className="tagRow"><span>达人运营</span><span>用户分层</span><span>内容策划</span><span>生命周期运营</span><span>数据复盘</span></div><div className="aboutActions"><a href="#work" className="primaryBtn">查看品牌 →</a><a href="mailto:ryanliu200212@gmail.com" className="outlineBtn">联系我</a></div></div><div className="photoDesk"><div className="tape"/><figure className="polaroid mainPhoto"><img src="/profile-duck.jpg" alt="戴着眼镜在电脑前工作的小黄鸭头像"/><figcaption>jiahua :)</figcaption></figure><div className="noteCard"><b>what I do</b><span>内容策划</span><span>达人协作</span><span>用户运营</span></div></div></section>
 
-    <section className="work paper section" id="work"><div className="grain"/><div className="workHead"><div><span className="eyebrow">BRANDS I WORKED WITH</span><h2>服务过的品牌</h2><i/></div><p>覆盖护理、服装赛道，负责达人筛选、内容协作、发布跟进与数据复盘。<b>点击品牌卡片查看案例 →</b></p></div><div className="caseCards">{cases.map((item,index)=><a className={`caseCard ${item.tone}`} key={item.id} href={`/case/${item.id}`}><span className="tape"/><div className={`visualCollage ${index===0?'brandLogoCover':''}`}>{index===0?<img src="/cases/mschu-cover.png" alt="Ms. Chu Soap & Beaut 品牌标志"/>:<><span className="mockPost p1">CONTENT</span><span className="mockPost p2">{index===1?'BEAUTY':'TIKTOK'}</span><span className="mockPost p3">{index===2?'LIFESTYLE':'GROWTH'}</span></>}</div><small>{item.kicker}</small><h3>{item.title}</h3><p>{item.period}</p><div className="quickStats">{item.stats.slice(0,2).map(s=><span key={s[1]}><b>{s[0]}</b>{s[1]}</span>)}</div><em>点击查看完整案例 ↗</em></a>)}</div></section>
+    <section className="work paper section" id="work"><div className="grain"/><div className="workHead"><div><span className="eyebrow">BRANDS I WORKED WITH</span><h2>服务过的品牌</h2><i/></div><p>覆盖美食、护理、服装等赛道，负责达人筛选、内容协作、发布跟进与数据复盘。<b>点击品牌卡片查看案例 →</b></p></div><div className="caseCards">{cases.map((item,index)=><a className={`caseCard ${item.tone}`} key={item.id} href={`/case/${item.id}`}><span className="tape"/><div className={`visualCollage ${index===0?'brandLogoCover':''}`}>{index===0?<img src="/cases/mschu-cover.png" alt="Ms. Chu Soap & Beaut 品牌标志"/>:<><span className="mockPost p1">CONTENT</span><span className="mockPost p2">{index===1?'BEAUTY':'TIKTOK'}</span><span className="mockPost p3">{index===2?'LIFESTYLE':'GROWTH'}</span></>}</div><small>{item.kicker}</small><h3>{item.title}</h3><p>{item.period}</p><div className="quickStats">{item.stats.slice(0,2).map(s=><span key={s[1]}><b>{s[0]}</b>{s[1]}</span>)}</div><em>点击查看完整案例 ↗</em></a>)}</div></section>
 
     <section className="section paper" id="overseas" aria-labelledby="overseas-title">
       <div className="workHead">
@@ -28,7 +28,7 @@ export default function Home(){
           <h2 id="overseas-title">海外内容运营</h2>
         </div>
         <div>
-          <p>为 InkSonic 策划并发布英文博客，从零创建 Reddit 品牌社区并发布英文首帖。</p>
+          <p>为 InkSonic 策划英文博客和Reddit 品牌社区。</p>
           <div className="overseasActions">
             <a className="outlineBtn" href="/case/reddit">查看 Reddit 案例 ↗</a>
             <a className="outlineBtn" href="/case/blog">查看英文博客案例 ↗</a>
